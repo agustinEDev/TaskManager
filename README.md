@@ -1,24 +1,22 @@
 <div align="center">
 
 ```
- ████████╗ █████╗ ███████╗██╗  ██╗
- ╚══██╔══╝██╔══██╗██╔════╝██║ ██╔╝
-    ██║   ███████║███████╗█████╔╝ 
-    ██║   ██╔══██║╚════██║██╔═██╗ 
-    ██║   ██║  ██║███████║██║  ██╗
-    ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
-    
- ███╗   ███╗ █████╗ ███╗   ██╗ █████╗  ██████╗ ███████╗██████╗ 
- ████╗ ████║██╔══██╗████╗  ██║██╔══██╗██╔════╝ ██╔════╝██╔══██╗
- ██╔████╔██║███████║██╔██╗ ██║███████║██║  ███╗█████╗  ██████╔╝
- ██║╚██╔╝██║██╔══██║██║╚██╗██║██╔══██║██║   ██║██╔══╝  ██╔══██╗
- ██║ ╚═╝ ██║██║  ██║██║ ╚████║██║  ██║╚██████╔╝███████╗██║  ██║
- ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝
+                ████████╗ █████╗ ███████╗██╗  ██╗
+                ╚══██╔══╝██╔══██╗██╔════╝██║ ██╔╝
+                    ██║   ███████║███████╗█████╔╝ 
+                    ██║   ██╔══██║╚════██║██╔═██╗ 
+                    ██║   ██║  ██║███████║██║  ██╗
+                    ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
+                    
+                ███╗   ███╗ █████╗ ███╗   ██╗ █████╗  ██████╗ ███████╗██████╗ 
+                ████╗ ████║██╔══██╗████╗  ██║██╔══██╗██╔════╝ ██╔════╝██╔══██╗
+                ██╔████╔██║███████║██╔██╗ ██║███████║██║  ███╗█████╗  ██████╔╝
+                ██║╚██╔╝██║██╔══██║██║╚██╗██║██╔══██║██║   ██║██╔══╝  ██╔══██╗
+                ██║ ╚═╝ ██║██║  ██║██║ ╚████║██║  ██║╚██████╔╝███████╗██║  ██║
+                ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝
 ```
 
 ## 🚀 Gestor de Tareas Inteligente con IA 🤖
-
-**Organiza, gestiona y automatiza tus tareas con el poder de la Inteligencia Artificial**
 
 </div>
 
@@ -88,7 +86,7 @@
 
 ```
 TaskManager/
-├── � main.py                    # Punto de entrada principal
+├── 📄 main.py                    # Punto de entrada principal
 ├── 📄 task_manager.py            # Lógica de negocio (Task, TaskManager)
 ├── 📄 ai_service.py              # Integración OpenAI para IA
 ├── 📄 requirements.txt           # Dependencias Python
@@ -113,7 +111,7 @@ TaskManager/
 │   └── 📄 pytest.ini             # Config pytest
 │
 └── 📁 docs/                      # Documentación
-    ├── � API.md                 # Documentación API
+    ├── 📄 API.md                 # Documentación API
     ├── 📄 CONTRIBUTING.md        # Guía contribución
     └── 📄 CHANGELOG.md           # Historial cambios
 ```
@@ -477,11 +475,11 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 
 ### 🔥 Actividad del Repositorio
 
-| 📊 **Métrica** | � **Estado** |
+| 📊 **Métrica** | 📊 **Estado** |
 |:---|:---:|
 | Commits | 🟢 Active |
 | Issues | 🟡 Low |
-| Pull Requests | � High |
+| Pull Requests | 🔵 High |
 | Stars | 📈 Growing |
 
 ### 🎯 **Roadmap**
