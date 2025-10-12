@@ -1,15 +1,28 @@
 <div align="center">
 
+<div align="center">
+
 ```
-████████╗ █████╗ ███████╗██╗  ██╗    ███╗   ███╗ █████╗ ███╗   ██╗ █████╗  ██████╗ ███████╗██████╗ 
-╚══██╔══╝██╔══██╗██╔════╝██║ ██╔╝    ████╗ ████║██╔══██╗████╗  ██║██╔══██╗██╔════╝ ██╔════╝██╔══██╗
-   ██║   ███████║███████╗█████╔╝     ██╔████╔██║███████║██╔██╗ ██║███████║██║  ███╗█████╗  ██████╔╝
-   ██║   ██╔══██║╚════██║██╔═██╗     ██║╚██╔╝██║██╔══██║██║╚██╗██║██╔══██║██║   ██║██╔══╝  ██╔══██╗
-   ██║   ██║  ██║███████║██║  ██╗    ██║ ╚═╝ ██║██║  ██║██║ ╚████║██║  ██║╚██████╔╝███████╗██║  ██║
-   ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝    ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝
+ ████████╗ █████╗ ███████╗██╗  ██╗
+ ╚══██╔══╝██╔══██╗██╔════╝██║ ██╔╝
+    ██║   ███████║███████╗█████╔╝ 
+    ██║   ██╔══██║╚════██║██╔═██╗ 
+    ██║   ██║  ██║███████║██║  ██╗
+    ╚═╝   ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝
+    
+ ███╗   ███╗ █████╗ ███╗   ██╗ █████╗  ██████╗ ███████╗██████╗ 
+ ████╗ ████║██╔══██╗████╗  ██║██╔══██╗██╔════╝ ██╔════╝██╔══██╗
+ ██╔████╔██║███████║██╔██╗ ██║███████║██║  ███╗█████╗  ██████╔╝
+ ██║╚██╔╝██║██╔══██║██║╚██╗██║██╔══██║██║   ██║██╔══╝  ██╔══██╗
+ ██║ ╚═╝ ██║██║  ██║██║ ╚████║██║  ██║╚██████╔╝███████╗██║  ██║
+ ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝
 ```
 
-<h3>🚀 Gestor de Tareas Inteligente con IA 🤖</h3>
+## 🚀 Gestor de Tareas Inteligente con IA 🤖
+
+**Organiza, gestiona y automatiza tus tareas con el poder de la Inteligencia Artificial**
+
+</div>
 
 <p align="center">
   <strong>Organiza, gestiona y automatiza tus tareas con el poder de la Inteligencia Artificial</strong>
@@ -77,35 +90,22 @@
 
 <div align="center">
 
-```
-                    🏗️ TaskManager Architecture
-                          
-┌─────────────────────────────────────────────────────────────┐
-│                     📦 TaskManager/                        │
-├─────────────────────────────────────────────────────────────┤
-│  🚀 main.py                    # 🎯 Punto de entrada       │
-│  🎛️  task_manager.py           # 🏗️  Core classes           │
-│  🤖 ai_service.py             # 🧠 OpenAI integration      │
-│  📋 requirements.txt          # 📦 Dependencies            │
-│  🔐 .env                      # 🗝️  Environment vars        │
-│  📝 .gitignore               # 🚫 Git exclusions          │
-│  💾 tasks.json               # 🗄️  Data persistence        │
-│  📄 README.md                # 📖 Documentation           │
-│  ⚖️  LICENSE                  # 📜 MIT License             │
-│  📂 tests/                   # 🧪 Test Suite              │
-│    ├── 📄 __init__.py         # 📦 Package init            │
-│    └── 🧪 test_task_manager.py # 🔬 Unit tests             │
-│  📁 scripts/                 # 🛠️  Development tools       │
-│    ├── 🧪 run_tests.py        # 🔬 Test runner             │
-│    └── 🛠️  dev.py              # 🔧 Development script      │
-│  📁 config/                  # ⚙️  Configuration files     │
-│    ├── ⚙️  pytest.ini          # 🔧 Test config             │
-│    └── 🔐 .env.example        # 📝 Environment template    │
-│  📁 docs/                    # 📚 Documentation            │
-│    ├── 📋 README.md           # 📖 Docs index              │
-│    └── 🚀 quick-start.md      # ⚡ Quick start guide       │
-└─────────────────────────────────────────────────────────────┘
-```
+### 📂 Archivos Principales
+- `main.py` - 🎯 Punto de entrada de la aplicación
+- `task_manager.py` - 🏗️ Clases principales (Task, TaskManager)
+- `ai_service.py` - 🧠 Integración con OpenAI para IA
+- `requirements.txt` - 📦 Dependencias del proyecto
+- `.env` - 🗝️ Variables de entorno
+- `.gitignore` - 🚫 Archivos ignorados por Git
+- `tasks.json` - 🗄️ Persistencia de datos
+- `README.md` - 📖 Documentación principal
+- `LICENSE` - ⚖️ Licencia MIT
+
+### 📁 Directorios
+- **`tests/`** - 🧪 Suite de tests unitarios
+- **`scripts/`** - 🛠️ Herramientas de desarrollo
+- **`config/`** - ⚙️ Archivos de configuración
+- **`docs/`** - 📚 Documentación adicional
 
 </div>
 
@@ -235,99 +235,18 @@ python3 main.py
 
 ### 🎨 Interfaz Principal
 
-```
-╔══════════════════════════════════════════════════════════╗
-║            🤖 Gestor de Tareas Inteligente               ║
-╠══════════════════════════════════════════════════════════╣
-║  1️⃣  📝 Añadir tarea                                     ║
-║  2️⃣  🤖 Añadir tarea compleja (con IA)                   ║
-║  3️⃣  📋 Listar tareas                                    ║
-║  4️⃣  ✅ Completar tarea                                  ║
-║  5️⃣  🗑️  Eliminar tarea                                  ║
-║  6️⃣  🚪 Salir                                            ║
-╚══════════════════════════════════════════════════════════╝
-```
+**🤖 Gestor de Tareas Inteligente**
+
+1. 📝 Añadir tarea
+2. 🤖 Añadir tarea compleja (con IA)
+3. 📋 Listar tareas
+4. ✅ Completar tarea
+5. 🗑️ Eliminar tarea
+6. 🚪 Salir
 
 </div>
 
-### 💡 Ejemplos Prácticos
 
-<div align="center">
-
-#### 🎯 **Demo Interactivo**
-
-</div>
-
-<details>
-<summary><strong>📝 Añadir Tarea Simple</strong></summary>
-
-```bash
-╔══════════════════════════════════════════════════════════╗
-║ Elige una opción: 1                                      ║
-╠══════════════════════════════════════════════════════════╣
-║ 📝 Describe la tarea: Comprar leche                      ║
-║                                                          ║
-║ ✅ Tarea añadida: Comprar leche                          ║
-║ 🆔 ID asignado: #1                                       ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</details>
-
-<details>
-<summary><strong>🤖 Tarea Compleja con IA</strong></summary>
-
-```bash
-╔══════════════════════════════════════════════════════════╗
-║ 📝 Describe la tarea: Desarrollar una aplicación web     ║
-║ 🤖 ¿Generar subtareas automáticamente? (s/n): s         ║
-╠══════════════════════════════════════════════════════════╣
-║ 🧠 Analizando con IA...                                  ║
-║                                                          ║
-║ ✨ Subtareas generadas:                                   ║
-║   📋 Definir los requisitos del proyecto                 ║
-║   🏗️  Diseñar la arquitectura de la aplicación           ║
-║   🎨 Crear el diseño de la interfaz de usuario          ║
-║   ⚙️  Configurar el entorno de desarrollo                ║
-║   💻 Implementar el backend básico                       ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</details>
-
-<details>
-<summary><strong>📋 Visualizar Tareas</strong></summary>
-
-```bash
-╔══════════════════════════════════════════════════════════╗
-║                    📋 Tus Tareas                         ║
-╠══════════════════════════════════════════════════════════╣
-║ [ ] #1: 🥛 Comprar leche                                 ║
-║ [ ] #2: 📋 Definir los requisitos del proyecto          ║
-║ [✅] #3: 🏗️ Diseñar la arquitectura de la aplicación     ║
-║ [ ] #4: 🎨 Crear el diseño de la interfaz               ║
-║ [✅] #5: ⚙️ Configurar el entorno de desarrollo          ║
-╠══════════════════════════════════════════════════════════╣
-║ 📊 Total: 5 tareas | ✅ Completadas: 2 | ⏳ Pendientes: 3  ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</details>
-
-<details>
-<summary><strong>✅ Completar Tarea</strong></summary>
-
-```bash
-╔══════════════════════════════════════════════════════════╗
-║ 🆔 ID de la tarea a completar: 1                        ║
-║                                                          ║
-║ ✅ Tarea completada: [✅] #1: Comprar leche              ║
-║ ⏰ Completada el: 2025-10-12 14:30:25                   ║
-║ 🎉 ¡Bien hecho!                                         ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</details>
 
 ## 🧪 Suite de Tests
 
@@ -341,56 +260,24 @@ python3 main.py
 
 </div>
 
-### 🚀 **Ejecutar Tests**
+### 🚀 Ejecutar Tests
 
-<table align="center">
-<tr>
-<td><strong>🎯 Método</strong></td>
-<td><strong>📝 Comando</strong></td>
-<td><strong>⚡ Velocidad</strong></td>
-</tr>
-<tr>
-<td>🔧 Script Personalizado</td>
-<td><code>python3 scripts/run_tests.py</code></td>
-<td>⚡ Rápido</td>
-</tr>
-<tr>
-<td>🛠️ Script de Desarrollo</td>
-<td><code>python3 scripts/dev.py test</code></td>
-<td>🚀 Moderno</td>
-</tr>
-<tr>
-<td>🐍 Unittest Nativo</td>
-<td><code>python3 -m unittest discover tests -v</code></td>
-<td>🐢 Estándar</td>
-</tr>
-<tr>
-<td>🧪 Pytest Avanzado</td>
-<td><code>pytest tests/ -v --cov</code></td>
-<td>🚀 Completo</td>
-</tr>
-</table>
+| 🎯 **Método** | 📝 **Comando** | ⚡ **Velocidad** |
+|:---:|:---:|:---:|
+| 🔧 Script Personalizado | `python3 scripts/run_tests.py` | ⚡ Rápido |
+| 🛠️ Script de Desarrollo | `python3 scripts/dev.py test` | 🚀 Moderno |
+| 🐍 Unittest Nativo | `python3 -m unittest discover tests -v` | 🐢 Estándar |
+| 🧪 Pytest Avanzado | `pytest tests/ -v --cov` | 🚀 Completo |
 
-### 📊 **Cobertura Detallada**
+### 📊 Cobertura Detallada
 
-<div align="center">
-
-```
-                    🧪 Test Coverage Matrix
-                          
-┌─────────────────────────────────────────────────────────────┐
-│                     📊 Coverage Report                     │
-├─────────────────────────────────────────────────────────────┤
-│  📁 task_manager.py     │ ████████████████████ 100%        │
-│  🤖 ai_service.py       │ ██████████████████   90%         │
-│  🚀 main.py             │ ███████████████████  95%         │
-│  🧪 tests/              │ ████████████████████ 100%        │
-├─────────────────────────────────────────────────────────────┤
-│  🎯 Total Coverage      │ ████████████████████ 98%         │
-└─────────────────────────────────────────────────────────────┘
-```
-
-</div>
+| 📁 **Archivo** | 📊 **Coverage** |
+|:---|:---:|
+| 📁 task_manager.py | 100% |
+| 🤖 ai_service.py | 90% |
+| 🚀 main.py | 95% |
+| 🧪 tests/ | 100% |
+| **🎯 Total** | **98%** |
 
 <details>
 <summary><strong>📋 Ver Tests Detallados</strong></summary>
@@ -405,25 +292,15 @@ python3 main.py
 
 </details>
 
-### 🎉 **Resultado de Tests**
+### 🎉 Resultado de Tests
 
-```bash
-╔══════════════════════════════════════════════════════════╗
-║                  🧪 Test Results                         ║
-╠══════════════════════════════════════════════════════════╣
-║  ✅ test_task_creation                   ... PASSED      ║
-║  ✅ test_add_task                        ... PASSED      ║
-║  ✅ test_complete_task_success           ... PASSED      ║
-║  ✅ test_delete_task_success             ... PASSED      ║
-║  ✅ test_save_and_load_tasks             ... PASSED      ║
-║  ✅ ... (12 more tests)                  ... PASSED      ║
-╠══════════════════════════════════════════════════════════╣
-║                    📊 SUMMARY                           ║
-║  Tests ejecutados: 17        Tiempo: 0.009s            ║
-║  ✅ Exitosos: 17             ❌ Errores: 0               ║
-║  🎯 Success Rate: 100%       📈 Coverage: 98%           ║
-╚══════════════════════════════════════════════════════════╝
-```
+**📊 Resumen de Ejecución:**
+- ✅ Tests ejecutados: **17**
+- ✅ Exitosos: **17**
+- ❌ Errores: **0**
+- 🎯 Success Rate: **100%**
+- 📈 Coverage: **98%**
+- ⏱️ Tiempo: **0.009s**
 
 ## 🏗️ Arquitectura
 
@@ -605,19 +482,10 @@ El proyecto incluye configuraciones para:
 
 </details>
 
-### 🆘 **¿Necesitas más ayuda?**
+### 🆘 ¿Necesitas más ayuda?
 
-<div align="center">
-
-<table>
-<tr>
-<td align="center">📧<br><strong>Email</strong><br><a href="mailto:support@taskmanager.dev">support@taskmanager.dev</a></td>
-<td align="center">💬<br><strong>Discussions</strong><br><a href="https://github.com/agustinEDev/TaskManager/discussions">GitHub Discussions</a></td>
-<td align="center">🐛<br><strong>Bug Report</strong><br><a href="https://github.com/agustinEDev/TaskManager/issues">Create Issue</a></td>
-</tr>
-</table>
-
-</div>
+- � **Discussions**: [GitHub Discussions](https://github.com/agustinEDev/TaskManager/discussions)
+- 🐛 **Bug Report**: [Create Issue](https://github.com/agustinEDev/TaskManager/issues)
 
 ## 📄 Licencia
 
@@ -674,55 +542,14 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 </tr>
 </table>
 
-### 🔥 **Actividad del Repositorio**
+### 🔥 Actividad del Repositorio
 
-```
-   Commits   │ ████████████████████████████████ │ Active
-   Issues    │ ████████████                     │ Low  
-   PRs       │ ██████████████████████████████   │ High
-   Stars     │ ████████████████████████████████ │ Growing
-```
-
-### 🎨 **Galería Visual**
-
-<details>
-<summary><strong>📸 Ver capturas de pantalla</strong></summary>
-
-<div align="center">
-
-#### 🖥️ **Interfaz Principal**
-```
-╔══════════════════════════════════════════════════════════╗
-║  🤖 TaskManager v1.0.0                                   ║
-║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
-║  📋 Tareas: 5 | ✅ Completadas: 2 | ⏳ Pendientes: 3     ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-#### 🤖 **IA en Acción**
-```
-╔══════════════════════════════════════════════════════════╗
-║  🧠 Analizando: "Crear una startup"                      ║
-║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
-║  ⚡ Generando subtareas inteligentes...                  ║
-║  📊 Procesando con OpenAI GPT-4o                        ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-#### 📊 **Dashboard de Progreso**
-```
-╔══════════════════════════════════════════════════════════╗
-║  📈 Productividad Personal                               ║
-║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
-║  Esta semana: ████████████ 75%                          ║
-║  Este mes:    ███████████████████ 90%                   ║
-║  Racha actual: 🔥 7 días                                 ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</div>
-
-</details>
+| 📊 **Métrica** | � **Estado** |
+|:---|:---:|
+| Commits | 🟢 Active |
+| Issues | 🟡 Low |
+| Pull Requests | � High |
+| Stars | 📈 Growing |
 
 ### 🎯 **Roadmap**
 
