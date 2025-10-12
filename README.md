@@ -422,65 +422,6 @@ El proyecto incluye configuraciones para:
 | 📚 **Documentación** | [Wiki](https://github.com/agustinEDev/TaskManager/wiki) | Guías detalladas y ejemplos |
 | 📧 **Contacto** | [Email](mailto:agustin@example.com) | Contacto directo con el autor |
 
-## � Licencia
-
-## � Licencia</details>
-
-<details>
-<summary><strong>🧪 Tests fallan</strong></summary>
-
-```bash
-╔══════════════════════════════════════════════════════════╗
-║ ❌ FAILED (failures=1, errors=0)                        ║
-╠══════════════════════════════════════════════════════════╣
-║ 🔧 Diagnóstico y Solución:                              ║
-║                                                          ║
-║ 1️⃣ Ejecutar con más detalle:                            ║
-║    python3 run_tests.py                                 ║
-║                                                          ║
-║ 2️⃣ Verificar permisos de archivos:                      ║
-║    chmod +x run_tests.py                                ║
-║                                                          ║
-║ 3️⃣ Limpiar archivos temporales:                         ║
-║    rm -rf __pycache__ *.pyc test_tasks.json             ║
-║                                                          ║
-║ 4️⃣ Reinstalar dependencias:                             ║
-║    pip install -r requirements.txt --force-reinstall    ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</details>
-
-<details>
-<summary><strong>🐍 Error de versión de Python</strong></summary>
-
-```bash
-╔══════════════════════════════════════════════════════════╗
-║ ❌ SyntaxError: invalid syntax (match/case)             ║
-╠══════════════════════════════════════════════════════════╣
-║ 🔧 Solución:                                            ║
-║                                                          ║
-║ El proyecto requiere Python 3.10+                      ║
-║                                                          ║
-║ 1️⃣ Verificar versión actual:                            ║
-║    python3 --version                                    ║
-║                                                          ║
-║ 2️⃣ Actualizar Python (macOS):                          ║
-║    brew install python@3.12                            ║
-║                                                          ║
-║ 3️⃣ Recrear entorno virtual:                             ║
-║    rm -rf .my_venv_tm                                   ║
-║    python3.12 -m venv .my_venv_tm                       ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</details>
-
-### 🆘 ¿Necesitas más ayuda?
-
-- � **Discussions**: [GitHub Discussions](https://github.com/agustinEDev/TaskManager/discussions)
-- 🐛 **Bug Report**: [Create Issue](https://github.com/agustinEDev/TaskManager/issues)
-
 ## 📄 Licencia
 
 Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
@@ -494,8 +435,6 @@ Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) par
 - OpenAI por la API de inteligencia artificial
 - La comunidad de Python por las excelentes librerías
 - Contribuidores y testers del proyecto
-
----
 
 ---
 
