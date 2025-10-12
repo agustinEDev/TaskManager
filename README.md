@@ -1,7 +1,5 @@
 <div align="center">
 
-<div align="center">
-
 ```
  ████████╗ █████╗ ███████╗██╗  ██╗
  ╚══██╔══╝██╔══██╗██╔════╝██║ ██╔╝
@@ -88,26 +86,37 @@
 
 ## 📁 Estructura del Proyecto
 
-<div align="center">
-
-### 📂 Archivos Principales
-- `main.py` - 🎯 Punto de entrada de la aplicación
-- `task_manager.py` - 🏗️ Clases principales (Task, TaskManager)
-- `ai_service.py` - 🧠 Integración con OpenAI para IA
-- `requirements.txt` - 📦 Dependencias del proyecto
-- `.env` - 🗝️ Variables de entorno
-- `.gitignore` - 🚫 Archivos ignorados por Git
-- `tasks.json` - 🗄️ Persistencia de datos
-- `README.md` - 📖 Documentación principal
-- `LICENSE` - ⚖️ Licencia MIT
-
-### 📁 Directorios
-- **`tests/`** - 🧪 Suite de tests unitarios
-- **`scripts/`** - 🛠️ Herramientas de desarrollo
-- **`config/`** - ⚙️ Archivos de configuración
-- **`docs/`** - 📚 Documentación adicional
-
-</div>
+```
+TaskManager/
+├── � main.py                    # Punto de entrada principal
+├── 📄 task_manager.py            # Lógica de negocio (Task, TaskManager)
+├── 📄 ai_service.py              # Integración OpenAI para IA
+├── 📄 requirements.txt           # Dependencias Python
+├── 📄 README.md                  # Documentación principal
+├── 📄 LICENSE                    # Licencia MIT
+├── 📄 .env                       # Variables de entorno
+├── 📄 .gitignore                 # Archivos ignorados por Git
+├── 📄 tasks.json                 # Persistencia de datos JSON
+│
+├── 📁 tests/                     # Suite de pruebas
+│   ├── 📄 __init__.py
+│   ├── 📄 test_task_manager.py   # Tests del core
+│   └── 📄 run_tests.py           # Ejecutor de tests
+│
+├── 📁 scripts/                   # Herramientas desarrollo
+│   ├── 📄 __init__.py
+│   ├── 📄 dev.py                 # Script desarrollo
+│   └── 📄 run_tests.py           # Ejecutor tests
+│
+├── 📁 config/                    # Configuraciones
+│   ├── 📄 settings.py            # Configuración app
+│   └── 📄 pytest.ini             # Config pytest
+│
+└── 📁 docs/                      # Documentación
+    ├── � API.md                 # Documentación API
+    ├── 📄 CONTRIBUTING.md        # Guía contribución
+    └── 📄 CHANGELOG.md           # Historial cambios
+```
 
 <details>
 <summary>📊 <strong>Ver detalles técnicos de cada archivo</strong></summary>
@@ -233,16 +242,24 @@ python3 main.py
 
 <div align="center">
 
-### 🎨 Interfaz Principal
+### 🖥️ Interfaz de Consola
 
-**🤖 Gestor de Tareas Inteligente**
-
-1. 📝 Añadir tarea
-2. 🤖 Añadir tarea compleja (con IA)
-3. 📋 Listar tareas
-4. ✅ Completar tarea
-5. 🗑️ Eliminar tarea
-6. 🚪 Salir
+```bash
+╔════════════════════════════════════════════════════════════╗
+║              🤖 GESTOR DE TAREAS INTELIGENTE               ║
+╠════════════════════════════════════════════════════════════╣
+║                                                            ║
+║  1. Añadir tarea                                           ║
+║  2. Añadir tarea compleja (con IA)                         ║
+║  3. Listar tareas                                          ║
+║  4. Completar tarea                                        ║
+║  5. Eliminar tarea                                         ║
+║  6. Salir                                                  ║
+║                                                            ║
+╠════════════════════════════════════════════════════════════╣
+║ Selecciona una opción (1-6): _                             ║
+╚════════════════════════════════════════════════════════════╝
+```
 
 </div>
 
@@ -260,6 +277,8 @@ python3 main.py
 
 </div>
 
+<div align="center">
+
 ### 🚀 Ejecutar Tests
 
 | 🎯 **Método** | 📝 **Comando** | ⚡ **Velocidad** |
@@ -272,12 +291,14 @@ python3 main.py
 ### 📊 Cobertura Detallada
 
 | 📁 **Archivo** | 📊 **Coverage** |
-|:---|:---:|
+|:---:|:---:|
 | 📁 task_manager.py | 100% |
 | 🤖 ai_service.py | 90% |
 | 🚀 main.py | 95% |
 | 🧪 tests/ | 100% |
 | **🎯 Total** | **98%** |
+
+</div>
 
 <details>
 <summary><strong>📋 Ver Tests Detallados</strong></summary>
@@ -381,56 +402,29 @@ El proyecto incluye configuraciones para:
 - Documenta nuevas funcionalidades
 - Añade tests para nuevas features
 
-## �️ Troubleshooting
+## 🛠️ Solución de Problemas
 
-<div align="center">
+### ❌ Problemas Comunes
 
-### 🚨 **Solución de Problemas Comunes**
+| 🔍 **Problema** | 🔧 **Solución Rápida** |
+|:---|:---|
+| **OpenAI API key no configurada** | `echo "OPENAI_API_KEY=tu_clave" >> .env` |
+| **ModuleNotFoundError** | `pip install -r requirements.txt` |
+| **Tests fallan** | `rm -rf __pycache__ && python3 run_tests.py` |
+| **Versión Python < 3.10** | `brew install python@3.12` |
 
-</div>
+### 🆘 ¿Necesitas más ayuda?
 
-<details>
-<summary><strong>🔑 Error: "OpenAI API key no configurada"</strong></summary>
+| 🔧 **Tipo de Ayuda** | 🔗 **Enlace** | 📝 **Descripción** |
+|:---|:---|:---|
+| 💬 **Discussiones** | [GitHub Discussions](https://github.com/agustinEDev/TaskManager/discussions) | Preguntas generales y discusiones |
+| 🐛 **Bug Report** | [Create Issue](https://github.com/agustinEDev/TaskManager/issues) | Reportar errores o problemas |
+| 📚 **Documentación** | [Wiki](https://github.com/agustinEDev/TaskManager/wiki) | Guías detalladas y ejemplos |
+| 📧 **Contacto** | [Email](mailto:agustin@example.com) | Contacto directo con el autor |
 
-```bash
-╔══════════════════════════════════════════════════════════╗
-║ ❌ Error: La API key de OpenAI no está configurada       ║
-╠══════════════════════════════════════════════════════════╣
-║ 🔧 Solución:                                            ║
-║                                                          ║
-║ 1️⃣ Obtén tu API key desde OpenAI:                       ║
-║    https://platform.openai.com/api-keys                 ║
-║                                                          ║
-║ 2️⃣ Configura la variable de entorno:                    ║
-║    echo "OPENAI_API_KEY=tu_api_key" >> .env             ║
-║                                                          ║
-║ 3️⃣ Reinicia la aplicación                               ║
-╚══════════════════════════════════════════════════════════╝
-```
+## � Licencia
 
-</details>
-
-<details>
-<summary><strong>📦 Error: "ModuleNotFoundError"</strong></summary>
-
-```bash
-╔══════════════════════════════════════════════════════════╗
-║ ❌ ModuleNotFoundError: No module named 'openai'        ║
-╠══════════════════════════════════════════════════════════╣
-║ 🔧 Solución:                                            ║
-║                                                          ║
-║ 1️⃣ Activar entorno virtual:                             ║
-║    source .my_venv_tm/bin/activate                      ║
-║                                                          ║
-║ 2️⃣ Actualizar pip:                                      ║
-║    pip install --upgrade pip                            ║
-║                                                          ║
-║ 3️⃣ Instalar dependencias:                               ║
-║    pip install -r requirements.txt                      ║
-╚══════════════════════════════════════════════════════════╝
-```
-
-</details>
+## � Licencia</details>
 
 <details>
 <summary><strong>🧪 Tests fallan</strong></summary>
