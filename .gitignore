@@ -3,3 +3,6 @@
 
 # Archivos temporales de Python
 __pycache__/
+
+# Archivos de persistencia de datos
+tasks.json
