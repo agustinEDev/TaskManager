@@ -1,25 +1,40 @@
-annotated-types==0.7.0
-anyio==4.11.0
-certifi==2025.10.5
-charset-normalizer==3.4.3
-distro==1.9.0
-dotenv==0.9.9
-h11==0.16.0
-httpcore==1.0.9
-httpx==0.28.1
-idna==3.10
-jiter==0.11.0
-openai==2.3.0
-pydantic==2.12.0
-pydantic_core==2.41.1
-python-dotenv==1.1.1
-requests==2.32.5
-sniffio==1.3.1
-tqdm==4.67.1
-typing-inspection==0.4.2
-typing_extensions==4.15.0
-urllib3==2.5.0
+# ===== DEPENDENCIAS PRINCIPALES =====
+# Estas son las librerías que tu código usa directamente
 
-# Testing dependencies
-pytest==8.3.3
-pytest-cov==6.0.0
+# Integración con OpenAI GPT para descomposición de tareas
+openai==2.3.0
+
+# Cargar variables de entorno desde archivo .env (para API keys)
+python-dotenv==1.1.1
+
+# ===== DEPENDENCIAS AUTOMÁTICAS =====
+# Estas se instalan automáticamente con las principales - NO tocar
+
+# Dependencias de OpenAI (comunicación HTTP y validación de datos)
+annotated-types==0.7.0     # Anotaciones de tipos para pydantic
+anyio==4.11.0              # Programación asíncrona
+certifi==2025.10.5         # Certificados SSL/TLS
+charset-normalizer==3.4.3  # Detección de codificación de texto
+distro==1.9.0              # Información del sistema operativo
+h11==0.16.0                # Protocolo HTTP/1.1
+httpcore==1.0.9            # Cliente HTTP de bajo nivel
+httpx==0.28.1              # Cliente HTTP moderno (usado por openai)
+idna==3.10                 # Soporte para dominios internacionales
+jiter==0.11.0              # Parser JSON rápido
+pydantic==2.12.0           # Validación de datos (usado por openai)
+pydantic_core==2.41.1     # Core de pydantic
+requests==2.32.5           # Cliente HTTP (dependencia común)
+sniffio==1.3.1             # Detección de entorno async/sync
+tqdm==4.67.1               # Barras de progreso
+typing-inspection==0.4.2   # Inspección de tipos
+typing_extensions==4.15.0  # Extensiones de typing
+urllib3==2.5.0             # Librería HTTP de bajo nivel
+
+# Dependencia obsoleta - se puede ignorar
+dotenv==0.9.9              # Versión antigua, python-dotenv es la correcta
+
+# ===== DEPENDENCIAS DE TESTING =====
+# Solo para desarrollo y pruebas unitarias
+
+pytest==8.3.3              # Framework para tests unitarios
+pytest-cov==6.0.0          # Medición de cobertura de código en tests

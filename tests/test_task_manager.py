@@ -161,14 +161,14 @@ class TestTaskManager(unittest.TestCase):
         
         # Verificar que la tarea se eliminó
         self.assertEqual(len(manager._tasks), initial_count - 1)
-        mock_print.assert_called_with("Tarea eliminada: [ ] #1: Tarea a eliminar")
+        mock_print.assert_called_with("Tarea 1 eliminada exitosamente")
     
     @patch('builtins.print')
     def test_delete_task_not_found(self, mock_print):
         """Test eliminar una tarea que no existe"""
         manager = TaskManager()
         manager.delete_task(99)
-        mock_print.assert_called_with("No se encontró la tarea con ID 99.")
+        mock_print.assert_called_with("No se encontró la tarea con ID 99")
     
     def test_save_and_load_tasks(self):
         """Test guardar y cargar tareas desde archivo"""

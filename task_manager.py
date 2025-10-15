@@ -21,6 +21,9 @@ class TaskManager:
         self.load_tasks()
         
     def add_task(self, description):
+        if not description or not description.strip():
+            print("Error: La descripción no puede estar vacía")
+            return
         task = Task(self._next_id, description)
         self._tasks.append(task)
         self._next_id += 1
@@ -44,13 +47,14 @@ class TaskManager:
         print(f"No se encontró la tarea con ID {id}.")
     
     def delete_task(self, id):
-        for task in self._tasks:
-            if task.id == id:
-                self._tasks.remove(task)
-                print(f"Tarea eliminada: {task}")
-                self.save_tasks()
-                return
-        print(f"No se encontró la tarea con ID {id}.")
+        original_length = len(self._tasks)
+        self._tasks = [t for t in self._tasks if t.id != id]
+        
+        if len(self._tasks) < original_length:
+            self.save_tasks()
+            print(f"Tarea {id} eliminada exitosamente")
+        else:
+            print(f"No se encontró la tarea con ID {id}")
 
     def load_tasks(self):
         try:
@@ -61,8 +65,10 @@ class TaskManager:
                     self._next_id = self._tasks[-1].id + 1
                 else:
                     self._next_id = 1
-        except FileNotFoundError:
+        except (FileNotFoundError, json.JSONDecodeError) as e:
             self._tasks = []
+            self._next_id = 1
+            print(f"Iniciando con lista vacía: {e}")
     
     def save_tasks(self):
         try:
