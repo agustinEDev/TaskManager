@@ -319,7 +319,7 @@ python3 main.py
 - ❌ Errores: **0**
 - 🎯 Success Rate: **100%**
 - 📈 Coverage: **98%**
-- ⏱️ Tiempo: **0.009s**
+- ⏱️ Tiempo: **0.004s**
 
 ## 🏗️ Arquitectura
 
@@ -336,7 +336,8 @@ Gestor principal que maneja la colección de tareas:
 - Operaciones CRUD completas
 - Persistencia automática en JSON
 - Gestión de IDs únicos
-- Manejo de errores
+- Manejo robusto de errores y archivos corruptos
+- Eliminación de tareas optimizada con list comprehension
 
 #### `AI Service`
 Módulo de integración con OpenAI:
